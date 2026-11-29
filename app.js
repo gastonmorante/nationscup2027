@@ -30,7 +30,27 @@
   // Centralized Bilingual Dictionary (i18n)
   const i18n = {
     es: {
-    "legal_tab_cookies": "Política de Cookies",
+        "layout_sub_loc": "Puerto Morelos, Riviera Maya",
+    "layout_sub_dates": "13 — 16 Enero 2027",
+    "layout_sub_capacity": "Aforo: 2,500 Asistentes VIP",
+    "layout_quick_label": "Acceso Directo:",
+    "layout_map_plan_title": "Master Plan Físico · Vista Superior Arquitectónica",
+    "map_mode_prices_btn": "Con Precios",
+    "map_mode_clean_btn": "Vista Limpia",
+    "layout_table_cat_vip": "VIP Polo Club",
+    "layout_table_cat_prem": "Premium Lounge",
+    "layout_table_cat_gen": "General & Village",
+    "layout_table_cat_dinner": "Players Welcome Dinner (Día 1)",
+    "layout_table_dinner_pp": "(Por persona)",
+    "layout_table_cat_ct": "Corporate Table",
+    "layout_table_cat_cp": "Corporate Premium",
+    "layout_table_cat_ce": "Corporate Executive",
+    "layout_table_cat_ps": "Private Corporate Suite",
+    "layout_table_cat_tp": "Corporate Tournament Partner",
+    "layout_table_pax_10": "10 Pax",
+    "layout_table_pax_20": "20 Pax",
+    "prog_poster_zoom_title": "Ver en pantalla completa",
+"legal_tab_cookies": "Política de Cookies",
     "footer_cookies_policy": "Política de Cookies",
     "footer_cookies_settings": "Configuración de Cookies",
     "cookie_banner_title": "Privacidad & Uso de Cookies",
@@ -659,7 +679,27 @@
       "btn_close_modal": "Cerrar",
     },
     en: {
-    "legal_tab_cookies": "Cookie Policy",
+        "layout_sub_loc": "Puerto Morelos, Riviera Maya",
+    "layout_sub_dates": "January 13 — 16, 2027",
+    "layout_sub_capacity": "Capacity: 2,500 VIP Guests",
+    "layout_quick_label": "Quick Direct Access:",
+    "layout_map_plan_title": "Physical Master Plan · Architectural Top View",
+    "map_mode_prices_btn": "With Pricing",
+    "map_mode_clean_btn": "Clean View",
+    "layout_table_cat_vip": "VIP Polo Club",
+    "layout_table_cat_prem": "Premium Lounge",
+    "layout_table_cat_gen": "General & Village",
+    "layout_table_cat_dinner": "Players Welcome Dinner (Day 1)",
+    "layout_table_dinner_pp": "(Per person)",
+    "layout_table_cat_ct": "Corporate Table",
+    "layout_table_cat_cp": "Corporate Premium",
+    "layout_table_cat_ce": "Corporate Executive",
+    "layout_table_cat_ps": "Private Corporate Suite",
+    "layout_table_cat_tp": "Corporate Tournament Partner",
+    "layout_table_pax_10": "10 Guests",
+    "layout_table_pax_20": "20 Guests",
+    "prog_poster_zoom_title": "View fullscreen",
+"legal_tab_cookies": "Cookie Policy",
     "footer_cookies_policy": "Cookie Policy",
     "footer_cookies_settings": "Cookie Settings",
     "cookie_banner_title": "Privacy & Cookie Notice",
@@ -1851,7 +1891,7 @@
     if (typeof window !== 'undefined' && window.state) {
       window.state.lang = lang;
     }
-    localStorage.setItem('nationscup_lang', lang);
+    try { localStorage.setItem('nationscup_lang', lang); } catch (e) {}
 
     // By default, prices are ALWAYS in USD; currency ONLY changes to MXN if user explicitly chooses MXN.
     // (Preserve user selected currency or default USD regardless of language)
