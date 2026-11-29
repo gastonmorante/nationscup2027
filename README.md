@@ -35,7 +35,7 @@ Designed for Brand Presidents, Global CMOs, CEOs, C-Levels, and Ultra-High-Net-W
 7. **Dynamic Multi-Currency Converter:**
    - Real-time price switching between **MXN**, **USD**, and **EUR** for all sponsorship tiers.
 
-8. **Direct WhatsApp Protocol (+34 722 11 62 48):**
+8. **Direct WhatsApp Protocol (+52 998 660 1930):**
    - Validated C-Level form with live message preview and automated redirect via WhatsApp API.
 
 9. **Mobile-Native Floating Action Dock:**

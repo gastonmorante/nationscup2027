@@ -141,7 +141,7 @@
       "prog_fee_card_sub": "(Aprox. $2,350 USD)",
       "prog_fee_card_includes": "INCLUYE 3 NOCHES DE HOSPEDAJE EN EL HOTEL CON OCUPACIÓN DOBLE, TODO INCLUIDO.",
       "prog_fee_card_cta": "Inscribir Equipo vía WhatsApp",
-      "prog_fee_card_cta_sub": "Contacto directo: 998 860 0499",
+      "prog_fee_card_cta_sub": "Contacto directo: +52 998 660 1930",
       "prog_hero_cta_full": "Ver Programa Completo & Convocatoria",
       "breadcrumb_home": "Inicio",
       "dock_pitch": "Pitch Deck",
@@ -186,7 +186,7 @@
       "prog_poster_btn_zoom": "Ampliar Cartel en HD",
       "prog_poster_btn_download": "Descargar Cartel Oficial",
       "prog_contact_direct_title": "Información & Ubicación",
-      "prog_contact_phone": "Tel / WhatsApp: +52 998 860 0499",
+      "prog_contact_phone": "Tel / WhatsApp: +52 998 660 1930",
       "prog_contact_address": "Ruta de los Cenotes Km 11.5, Puerto Morelos, Quintana Roo",
       "prog_contact_web": "elreypolo.com · FB elreypolocountryclub",
       "prog_endorsed_label": "Instituciones y Avales Oficiales:",
@@ -444,7 +444,7 @@
     "mobility_btn": "Coordinar Alianza vía WhatsApp",
     "form_kicker": "PROTOCOLO INSTITUCIONAL RESERVADO",
     "form_title": "Solicitud de Dossier & Bloqueo de Exclusividad",
-    "form_subtitle": "Contacto directo con la Presidencia del Comité de Patrocinios vía WhatsApp (+34 722 11 62 48).",
+    "form_subtitle": "Contacto directo con la Presidencia del Comité de Patrocinios vía WhatsApp (+52 998 660 1930).",
     "lbl_name": "Nombre Completo del Directivo *",
     "ph_name": "Ej. Lic. Fernando de la Mora",
     "lbl_company": "Empresa / Marca Representada *",
@@ -522,7 +522,7 @@
     "footer_rights": "Todos los derechos reservados. Evento oficial de polo de alto hándicap.",
     "footer_confidential": "Aviso de Confidencialidad: La información comercial, planos y tarifas contenidas en este portal son de distribución reservada para comités de patrocinio formalmente convocados.",
     "footer_address": "El Rey Polo Country Club: Carretera Puerto Morelos - Leona Vicario Km 11 (Ruta de los Cenotes, VX9Q+H2), Puerto Morelos, Q. Roo, México.",
-    "footer_whatsapp_direct": "Línea Directa Comité: +34 722 11 62 48",
+    "footer_whatsapp_direct": "Línea Directa Comité: +52 998 660 1930",
     "tier_grid_title": "1. SPONSORS CORPORATIVOS POR NIVEL",
     "tier_grid_sub": "Exclusividad & Presencia en Cancha",
     "item_d_sub": "Patrocinador Titular (Nombre del Torneo) · Presencia en Todos los Puntos",
@@ -770,7 +770,7 @@
       "prog_fee_card_sub": "(Approx. $2,350 USD)",
       "prog_fee_card_includes": "INCLUDES 3 NIGHTS HOTEL STAY WITH DOUBLE OCCUPANCY, ALL INCLUSIVE.",
       "prog_fee_card_cta": "Register Team via WhatsApp",
-      "prog_fee_card_cta_sub": "Direct contact: +52 998 860 0499",
+      "prog_fee_card_cta_sub": "Direct contact: +52 998 660 1930",
       "prog_hero_cta_full": "View Full Schedule & Announcement",
       "breadcrumb_home": "Home",
       "dock_pitch": "Pitch Deck",
@@ -827,7 +827,7 @@
       "prog_poster_btn_zoom": "Enlarge Poster in HD",
       "prog_poster_btn_download": "Download Official Poster",
       "prog_contact_direct_title": "Info & Venue Location",
-      "prog_contact_phone": "Tel / WhatsApp: +52 998 860 0499",
+      "prog_contact_phone": "Tel / WhatsApp: +52 998 660 1930",
       "prog_contact_address": "Ruta de los Cenotes Km 11.5, Puerto Morelos, Quintana Roo, Mexico",
       "prog_contact_web": "elreypolo.com · FB elreypolocountryclub",
       "prog_endorsed_label": "Official Sanctioning Bodies & Tourism:",
@@ -1085,7 +1085,7 @@
     "mobility_btn": "Coordinate Mobility via WhatsApp",
     "form_kicker": "RESERVED INSTITUTIONAL PROTOCOL",
     "form_title": "Executive Dossier Request & Exclusivity Lock",
-    "form_subtitle": "Direct communication with the Organizing Committee Presidency on WhatsApp (+34 722 11 62 48).",
+    "form_subtitle": "Direct communication with the Organizing Committee Presidency on WhatsApp (+52 998 660 1930).",
     "lbl_name": "Executive Full Name *",
     "ph_name": "e.g., Lord Alexander Cavendish",
     "lbl_company": "Enterprise / Represented Brand *",
@@ -1163,7 +1163,7 @@
     "footer_rights": "All rights reserved. Official high-goal polo championship.",
     "footer_confidential": "Confidentiality Notice: The commercial data, site plans and rates herein are reserved strictly for prospective brand partners under formal invitation.",
     "footer_address": "El Rey Polo Country Club: Puerto Morelos - Leona Vicario Hwy Km 11 (Cenote Route, VX9Q+H2), Puerto Morelos, Quintana Roo, Mexico.",
-    "footer_whatsapp_direct": "Direct Committee Desk: +34 722 11 62 48",
+    "footer_whatsapp_direct": "Direct Committee Desk: +52 998 660 1930",
     "tier_grid_title": "1. CORPORATE SPONSORSHIP TIERS",
     "tier_grid_sub": "Exclusivity & Pitch Presence",
     "item_d_sub": "Title Tournament Naming Rights · Ubiquitous Presence at All Touchpoints",
@@ -2017,121 +2017,121 @@
     const waCatalog = [
       {
         kw: ['inscribir un equipo', 'register a team', 'inscripción de equipo'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, solicito información para inscribir un equipo en la Nations Cup 2027",
         en: "Hello, I would like to request information to register a team for Nations Cup 2027"
       },
       {
         kw: ['registrar un equipo para el torneo', 'register a team for the nations cup', 'deseo registrar un equipo'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, deseo registrar un equipo para el torneo Nations Cup 2027",
         en: "Hello, I would like to register a team for the Nations Cup 2027 tournament"
       },
       {
         kw: ['información sobre el programa y registro', 'information regarding the official schedule and team registration', 'programa y registro'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, deseo solicitar información sobre el Programa y Registro de Equipos para Nations Cup 2027",
         en: "Hello, I would like to request information regarding the Official Schedule and Team Registration for Nations Cup 2027"
       },
       {
         kw: ['información sobre el torneo', 'information regarding the nations cup 2027 tournament', 'información sobre nations cup', 'deseo información sobre'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, deseo información sobre el torneo Nations Cup 2027",
         en: "Hello, I would like information regarding the Nations Cup 2027 tournament"
       },
       {
         kw: ['reservar una mesa vip', 'reserve a vip table', 'mesa vip'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, deseo reservar una mesa VIP en Nations Cup 2027",
         en: "Hello, I would like to reserve a VIP table for Nations Cup 2027"
       },
       {
         kw: ['información y reserva para nations cup', 'information and vip reservation', 'solicitar información y reserva'],
-        phone: "529988600499",
+        phone: "529986601930",
         es: "Hola, deseo solicitar información y reserva para Nations Cup 2027",
         en: "Hello, I would like to request information and VIP reservation for Nations Cup 2027"
       },
       {
         kw: ['nivel platino', 'platinum level', 'patrocinador principal'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, solicito formalmente el bloqueo del Nivel Platino (Patrocinador Principal) para Nations Cup 2027.",
         en: "Hello, I formally request category hold for Platinum Level (Lead Partner) for Nations Cup 2027."
       },
       {
         kw: ['nivel oro', 'gold level'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Nivel Oro para Nations Cup 2027.",
         en: "Hello, I wish to reserve Gold Level for Nations Cup 2027."
       },
       {
         kw: ['nivel plata', 'silver level'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Nivel Plata para Nations Cup 2027.",
         en: "Hello, I wish to reserve Silver Level for Nations Cup 2027."
       },
       {
         kw: ['nivel bronce', 'bronze level'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Nivel Bronce para Nations Cup 2027.",
         en: "Hello, I wish to reserve Bronze Level for Nations Cup 2027."
       },
       {
         kw: ['nombre del torneo', 'tournament naming rights', '80,000'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo solicitar la exclusividad del Nombre del Torneo (80,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to request Tournament Naming Rights exclusivity (80,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['sponsoreo exclusivo de un equipo', 'exclusive team sponsorship', '25,000'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Sponsoreo Exclusivo de un Equipo (25,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Exclusive Team Sponsorship (25,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['speaker del torneo', 'tournament speaker'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Patrocinio del Speaker del Torneo (20,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Tournament Speaker Sponsorship (20,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['pantallas gigantes', 'giant video screens', 'vídeos en pantallas'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Patrocinio de Vídeos en Pantallas Gigantes (20,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Giant Video Screens Sponsorship (20,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['campo de polo', 'polo pitch naming', '15,000'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Nombre del Campo de Polo (15,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Polo Pitch Naming Rights (15,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['patrocinio de cartelera', 'pitchside board'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Patrocinio de Cartelera (5,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Pitchside Board Sponsorship (5,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['mejor jugador mvp', 'mvp player award'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Patrocinio Premio Mejor Jugador MVP (5,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve MVP Player Award Sponsorship (5,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['mejor caballo', 'best playing pony'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo bloquear el Patrocinio Premio Mejor Caballo (5,000 USD) para Nations Cup 2027.",
         en: "Hello, I wish to reserve Best Playing Pony Award Sponsorship (5,000 USD) for Nations Cup 2027."
       },
       {
         kw: ['sponsor gastronómico', 'culinary sponsor', 'restaurante como sponsor'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo postular nuestro restaurante como Sponsor Gastronómico para Nations Cup 2027.",
         en: "Hello, I wish to apply our restaurant as Official Culinary Sponsor for Nations Cup 2027."
       },
       {
         kw: ['movilidad o transporte', 'mobility or luxury fleet'],
-        phone: "34722116248",
+        phone: "529986601930",
         es: "Hola, deseo coordinar una alianza de Movilidad o Transporte Oficial para Nations Cup 2027.",
         en: "Hello, I wish to coordinate an Official Mobility or Luxury Fleet Partnership for Nations Cup 2027."
       }
@@ -3041,8 +3041,8 @@
   }
 
 
-  // --- 11. DIRECT WHATSAPP URL GENERATOR (+34 722 11 62 48) ---
-  const WHATSAPP_PHONE = "34722116248"; // +34 722 11 62 48
+  // --- 11. DIRECT WHATSAPP URL GENERATOR (+52 998 660 1930) ---
+  const WHATSAPP_PHONE = "529986601930"; // +52 998 660 1930
 
   function generateWhatsAppMessage() {
     const isEs = state.lang === 'es';
