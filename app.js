@@ -3158,7 +3158,7 @@
         );
 
         setTimeout(() => {
-          window.open(url, '_blank');
+          window.open(url, '_blank', 'noopener,noreferrer');
         }, 350);
       });
     }

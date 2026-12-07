@@ -8,6 +8,17 @@ Options -Indexes
 ServerSignature Off
 AddDefaultCharset UTF-8
 
+# Defense-in-depth: deny direct access to dynamic scripts, backups, and config files
+<FilesMatch "\.(php[0-9]?|phtml|phar|cgi|pl|py|sh|sql|bak|log|ini|bat|url|env|htaccess|htpasswd)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
 # MIME TYPES (Next-Gen Formats & Web Standards)
 <IfModule mod_mime.c>
   AddType image/webp .webp
@@ -16,10 +27,23 @@ AddDefaultCharset UTF-8
   AddType application/xml .xml
 </IfModule>
 
-# 2. CANONICAL HTTPS & WWW REDIRECTION + ROUTING
+# 2. CANONICAL HTTPS & WWW REDIRECTION + ROUTING + HARDENING
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # Allow only static read methods (GET, HEAD, OPTIONS)
+  RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|OPTIONS)$ [NC]
+  RewriteRule .* - [F,L]
+
+  # Block hidden files & directories (.git, .env, .htaccess, etc.) EXCEPT /.well-known/ (SSL & security.txt)
+  RewriteRule ^(?!\.well-known/)(.*/)?\. - [F,L]
+
+  # Block executable, backup, config, and internal extensions everywhere
+  RewriteRule \.(php[0-9]?|phtml|phar|cgi|pl|py|sh|asp|aspx|jsp|sql|bak|old|orig|tmp|log|ini|bat|url|md|zip|prproj|prin)$ - [F,NC,L]
+
+  # Block access to repo-only directories if ever uploaded by mistake
+  RewriteRule ^(security|\.github)(/|$) - [F,NC,L]
 
   # Force HTTPS
   RewriteCond %{HTTPS} off [OR]
@@ -51,9 +75,17 @@ AddDefaultCharset UTF-8
 # Vary Header for WebP Content Negotiation & Security Headers
 <IfModule mod_headers.c>
   Header append Vary Accept env=REDIRECT_accept
+  Header always unset X-Powered-By
+  Header always unset Server
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
   Header always set X-Content-Type-Options "nosniff"
-  Header always set X-XSS-Protection "1; mode=block"
+  Header always set X-Frame-Options "DENY"
+  Header always set X-XSS-Protection "0"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), gyroscope=(self), accelerometer=(self)"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://api.country.is; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'none'; upgrade-insecure-requests"
 
   # Force immediate revalidation on scripts & styles to prevent stale browser cache
   <FilesMatch "\.(js|css|json|html)$">

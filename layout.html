@@ -71,36 +71,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
 
   <!-- Tailwind CSS con Configuracion Oficial -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "racing-green": {
-              DEFAULT: "#004225",
-              dark: "#06110B",
-              deep: "#081810",
-              emerald: "#0E2A1F",
-              light: "#006c46"
-            },
-            "warm-bronze": {
-              DEFAULT: "#D4AF37",
-              dark: "#A88344",
-              light: "#F3E5AB",
-              bright: "#FFE89E"
-            }
-          },
-          fontFamily: {
-            headline: ["Playfair Display", "serif"],
-            cinzel: ["Cinzel", "serif"],
-            body: ["Montserrat", "sans-serif"]
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="assets/css/tailwind-layout.min.css?v=20261206_sec1"/>
 
   <style>
     /* ==========================================================================
@@ -308,7 +279,7 @@
           class="inline-flex items-center gap-2 bg-[#06110B] text-[#F3E5AB] hover:text-white hover:bg-[#0E2A1F] text-xs font-semibold uppercase px-4 py-2 rounded-full border border-[#D4AF37]/60 hover:border-[#D4AF37] shadow-[0_2px_8px_rgba(0,0,0,0.15)] hover:shadow-[0_0_18px_rgba(212,175,55,0.35)] transition-all duration-300 group" 
           href="https://wa.me/529986601930?text=Hola,%20deseo%20solicitar%20informaci%C3%B3n%20y%20reserva%20para%20Nations%20Cup%202027" 
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
         >
           <span class="material-symbols-outlined text-[17px] text-[#D4AF37] group-hover:scale-110 transition-transform">concierge</span>
           <span data-i18n="btn_whatsapp_vip" class="tracking-wider hidden sm:inline">WhatsApp VIP</span>
@@ -361,7 +332,7 @@
 
         <!-- Acciones Rápidas de Reserva y Descarga -->
         <div class="flex flex-wrap items-center gap-3">
-          <a 
+          <a rel="noopener noreferrer" 
             href="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf" 
             download="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf"
             target="_blank"
@@ -374,7 +345,7 @@
           <a 
             href="https://wa.me/529986601930?text=Hola,%20deseo%20reservar%20una%20mesa%20VIP%20en%20Nations%20Cup%202027" 
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#081810] border border-[#D4AF37]/50 hover:border-[#D4AF37] text-[#D4AF37] hover:text-white font-semibold text-xs uppercase tracking-wider transition-all"
           >
             <span class="material-symbols-outlined text-[18px]">support_agent</span>
@@ -848,7 +819,7 @@
               id="modal-zone-whatsapp-btn" 
               href="#" 
               target="_blank" 
-              rel="noopener"
+              rel="noopener noreferrer"
               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-[#A88344] via-[#D4AF37] to-[#A88344] text-[#06110B] font-bold text-xs uppercase tracking-wider shadow-[0_0_18px_rgba(212,175,55,0.4)] hover:shadow-[0_0_24px_rgba(212,175,55,0.6)] transition-all transform hover:scale-[1.01]"
             >
               <span class="material-symbols-outlined text-[18px]">chat</span>
@@ -954,7 +925,7 @@
               </button>
             </li>
             <li>
-              <a href="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf" target="_blank" class="flex items-center gap-2 hover:text-[#D4AF37] transition-colors">
+              <a rel="noopener noreferrer" href="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf" target="_blank" class="flex items-center gap-2 hover:text-[#D4AF37] transition-colors">
                 <span class="material-symbols-outlined text-[#D4AF37] text-[16px]">picture_as_pdf</span>
                 <span>Precios & Mesas Oficiales (PDF)</span>
               </a>
@@ -1073,7 +1044,7 @@
       <span class="material-symbols-outlined text-[18px]">military_tech</span>
       <span data-i18n="dock_tiers">Patrocinios</span>
     </a>
-    <a href="https://wa.me/529986601930?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20Nations%20Cup%202027" target="_blank" class="flex flex-col items-center gap-0.5 text-[#D4AF37]">
+    <a rel="noopener noreferrer" href="https://wa.me/529986601930?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20Nations%20Cup%202027" target="_blank" class="flex flex-col items-center gap-0.5 text-[#D4AF37]">
       <span class="material-symbols-outlined text-[18px]">chat</span>
       <span>WhatsApp</span>
     </a>
@@ -1082,7 +1053,7 @@
   <!-- ============================================================================== -->
   <!-- 9. SCRIPTS: APLICACIÓN Y CONTROLADOR INTERACTIVO DEL LAYOUT                     -->
   <!-- ============================================================================== -->
-  <script src="app.js?v=20261129_v2"></script>
+  <script src="app.js?v=20261206_sec1"></script>
   <script>
     // ZONES DATA EMBEDDED WITH SCREEN ON THE LEFT WING (25.1% Left, 13.4% Top)
     window.NC_ZONES = [

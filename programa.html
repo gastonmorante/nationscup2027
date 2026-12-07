@@ -97,42 +97,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "racing-green-dark": "#07140E",
-            "racing-green": "#0B1E15",
-            "racing-green-light": "#153325",
-            "warm-bronze": "#A88344",
-            "warm-bronze-dark": "#8C6A32",
-            "champagne": "#C5A059",
-            "champagne-light": "#F3E5AB",
-            "canvas-alabaster": "#0C1812",
-            "canvas-ivory": "#07140E",
-            "surface": "#07140E",
-            "surface-container": "#0B1E15",
-            "surface-container-low": "#06110B",
-            "surface-container-lowest": "#040A07",
-            "surface-container-high": "#122A1E",
-            "on-surface": "#FBF9F5",
-            "on-surface-variant": "#D1C7B7",
-            "outline": "#A88344",
-            "outline-variant": "rgba(168, 131, 68, 0.35)",
-          },
-          fontFamily: {
-            headline: ["'Playfair Display'", "Georgia", "serif"],
-            brand: ["'Cinzel'", "serif"],
-            body: ["'Montserrat'", "sans-serif"],
-            mono: ["ui-monospace", "SFMono-Regular", "monospace"]
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="assets/css/tailwind-programa.min.css?v=20261206_sec1"/>
 
   <!-- Hoja de Estilos Personalizada -->
   <link rel="stylesheet" href="styles.css?v=20261129_v1">
@@ -865,7 +830,7 @@
               </button>
             </li>
             <li>
-              <a href="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf" target="_blank" class="flex items-center gap-2 hover:text-[#D4AF37] transition-colors">
+              <a rel="noopener noreferrer" href="Nations_Cup_2027_Precios_Amenidades_Mesas.pdf" target="_blank" class="flex items-center gap-2 hover:text-[#D4AF37] transition-colors">
                 <span class="material-symbols-outlined text-[#D4AF37] text-[16px]">picture_as_pdf</span>
                 <span data-i18n="footer_table_prices_pdf">Precios & Mesas Oficiales (PDF)</span>
               </a>
@@ -929,7 +894,7 @@
       <span class="material-symbols-outlined text-[18px]">map</span>
       <span data-i18n="dock_layout">Layout</span>
     </a>
-    <a href="https://wa.me/529986601930?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20el%20torneo%20Nations%20Cup%202027" target="_blank" class="flex flex-col items-center gap-0.5 text-[#D4AF37]">
+    <a rel="noopener noreferrer" href="https://wa.me/529986601930?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20el%20torneo%20Nations%20Cup%202027" target="_blank" class="flex flex-col items-center gap-0.5 text-[#D4AF37]">
       <span class="material-symbols-outlined text-[18px]">chat</span>
       <span>WhatsApp</span>
     </a>
@@ -938,7 +903,7 @@
   <!-- ============================================================================== -->
   <!-- 9. SCRIPTS                                                                     -->
   <!-- ============================================================================== -->
-  <script src="app.js?v=20261129_v2"></script>
+  <script src="app.js?v=20261206_sec1"></script>
   <script>
     window.openPosterLightbox = function() {
       const modal = document.getElementById('poster-lightbox-modal');

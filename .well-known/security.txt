@@ -1,0 +1,4 @@
+Contact: mailto:presidencia@nationscup2027.com
+Preferred-Languages: es, en
+Canonical: https://www.nationscup2027.com/.well-known/security.txt
+Expires: 2027-12-31T23:59:59.000Z

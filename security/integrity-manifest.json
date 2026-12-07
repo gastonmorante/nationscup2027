@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-07T04:24:02.778Z",
+  "site": "https://www.nationscup2027.com",
+  "invariants": {
+    "expectedPhone": "529986601930",
+    "expectedClabe": "012180011940334937",
+    "expectedSwift": "CHASUS33",
+    "allowedScriptOrigins": []
+  },
+  "files": {
+    ".htaccess": {
+      "size": 5924,
+      "sha256": "c4da45b45df0ec1c7fc09e4f04534d71975007cdf2ebadfd1d3a7541fc6079c7"
+    },
+    ".well-known/security.txt": {
+      "size": 176,
+      "sha256": "02ea427ebbbd647f90bedd035d1818642d90118c2ed72375a6c5f311172be1cd"
+    },
+    "robots.txt": {
+      "size": 75,
+      "sha256": "1809668f2c4d1f21966aade0ad6929d4f14cb4276650e2312a276c9d02a1569c"
+    },
+    "sitemap.xml": {
+      "size": 4639,
+      "sha256": "0aecd06eea599ccb8b03e87712a8dd7ecaf0a531afd8eaf67bf5cd8d2eec1286"
+    },
+    "styles.css": {
+      "size": 10691,
+      "sha256": "dc70c354577df388708260cf7d1c2160df12e0c745af935bdee721b12b5f993a"
+    },
+    "app.js": {
+      "size": 209803,
+      "sha256": "47a0e82ce83c36e97bc90f8df3177a263e0abc8c65f8ca1aa4faeef6abfae052"
+    },
+    "programa.jpeg": {
+      "size": 576816,
+      "sha256": "dc1c191a92e161097cab71f94fe15ba0ccf70cb5044500226d68d6246cb004a5"
+    },
+    "contacto.html": {
+      "size": 86372,
+      "sha256": "b86dbed49aa916325897994614a90744148e36ab48f1fa63affd68db8116d140"
+    },
+    "galeria.html": {
+      "size": 89298,
+      "sha256": "ba28d1fd059abd03ea352b713129ddd9259d2fc81271f8c00fae57b10f3ac0c6"
+    },
+    "index.html": {
+      "size": 215009,
+      "sha256": "69882a05c6c0e2b69d4e9a51bb13299b526acf6b51e20a34bf4737df56d8b520"
+    },
+    "layout.html": {
+      "size": 133422,
+      "sha256": "2af7fa979749e1da90bb003ca7b9c8afc478bfc88c65169e4e507a7bc702dfbb"
+    },
+    "patrocinios.html": {
+      "size": 124163,
+      "sha256": "9aae3e1448dd0b56b824423250238820784d820bd19dedafbd97906ab7888949"
+    },
+    "pitch-deck.html": {
+      "size": 87297,
+      "sha256": "2799b0ef442068dcdbf7f1f7faf371a19c3e44429feb7cf0949cac14aababfec"
+    },
+    "programa.html": {
+      "size": 60262,
+      "sha256": "a11ae2bbc6b8ffda80b131864ac19ecc94bf77f9873ae43537793f23e2ed3c53"
+    },
+    "tour-360.html": {
+      "size": 81667,
+      "sha256": "a8088bc8a012b839ac314d7f417b8bf15d542075a841adc1592fbee4cc052ab7"
+    },
+    "assets/css/tailwind-layout.min.css": {
+      "size": 35659,
+      "sha256": "d29f1ab512700d97b14343a347f23cda6bb6cf92bac8fcdbaf0c3ee3785449b6"
+    },
+    "assets/css/tailwind-main.min.css": {
+      "size": 47229,
+      "sha256": "b34fd21d65fd3dddbebc26234241ef2788d933ad1f2db122430e9b62a18e8cbb"
+    },
+    "assets/css/tailwind-programa.min.css": {
+      "size": 31792,
+      "sha256": "1e2a98c37d06db9efe735442e18282fc996a462f59a5546fe85bba99d02306f9"
+    },
+    "assets/vendor/pannellum/pannellum.css": {
+      "size": 9677,
+      "sha256": "a7f1d7b86f1068f228d92f1b0aef95bd41d1e2e12785516573adbf552ee2793d"
+    },
+    "assets/vendor/pannellum/pannellum.js": {
+      "size": 56249,
+      "sha256": "a28b2f7b339fd0a602c6769df1dca6ad43af73bc8c6a5be67209715289c12a9a"
+    },
+    "assets/photos/programa.jpg": {
+      "size": 576816,
+      "sha256": "dc1c191a92e161097cab71f94fe15ba0ccf70cb5044500226d68d6246cb004a5"
+    },
+    "assets/photos/programa.webp": {
+      "size": 348360,
+      "sha256": "8580129dc1f9c9d832b783079caeac7caa1943318a1b025d83fca5b5549841e1"
+    }
+  }
+}

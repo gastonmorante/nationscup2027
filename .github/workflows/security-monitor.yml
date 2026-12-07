@@ -1,0 +1,22 @@
+name: Live Site Security & Integrity Monitor
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  security-audit:
+    name: Audit www.nationscup2027.com
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout official integrity baseline
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run live integrity and security header checks
+        run: node security/check-live-site.js

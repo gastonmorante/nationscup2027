@@ -150,123 +150,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
 
   <!-- Visor Panoramico Pannellum 360 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
-  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js" defer></script>
+  <link rel="stylesheet" href="assets/vendor/pannellum/pannellum.css?v=2.5.6"/>
+  <script src="assets/vendor/pannellum/pannellum.js?v=2.5.6" defer></script>
 
   <!-- Tailwind CSS con Configuracion Oficial -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "outline": "#727974",
-            "on-surface-variant": "#424844",
-            "on-tertiary": "#ffffff",
-            "surface-bright": "#fbf9f5",
-            "on-secondary": "#ffffff",
-            "on-secondary-fixed-variant": "#574500",
-            "on-primary": "#ffffff",
-            "inverse-on-surface": "#f2f0ed",
-            "error-container": "#ffdad6",
-            "on-error": "#ffffff",
-            "surface-container": "#efeeea",
-            "on-primary-fixed-variant": "#324c40",
-            "tertiary": "#160d00",
-            "racing-green-dark": "#07140E",
-            "surface": "#fbf9f5",
-            "surface-container-lowest": "#ffffff",
-            "outline-variant": "#c2c8c2",
-            "on-secondary-container": "#745c00",
-            "tertiary-fixed-dim": "#e9c176",
-            "inverse-primary": "afcdbd",
-            "tertiary-fixed": "#ffdea5",
-            "on-surface": "#1b1c1a",
-            "canvas-alabaster": "#FBF9F5",
-            "border-gold-glow": "rgba(212, 175, 55, 0.45)",
-            "on-secondary-fixed": "#241a00",
-            "pure-white": "#FFFFFF",
-            "surface-variant": "#e4e2de",
-            "secondary-container": "#fed65b",
-            "surface-container-highest": "#e4e2de",
-            "on-tertiary-container": "#a88642",
-            "primary-fixed": "#cbead8",
-            "background": "#fbf9f5",
-            "warm-bronze": "#A88344",
-            "on-primary-container": "#759283",
-            "primary-container": "#0e291e",
-            "surface-container-low": "#f5f3ef",
-            "primary-fixed-dim": "#afcdbd",
-            "secondary-fixed-dim": "#e9c349",
-            "on-tertiary-fixed-variant": "#5d4201",
-            "on-primary-fixed": "#052016",
-            "border-gold-subtle": "rgba(212, 175, 55, 0.28)",
-            "surface-container-high": "#eae8e4",
-            "on-background": "#1b1c1a",
-            "canvas-ivory": "#F5F2EB",
-            "on-error-container": "#93000a",
-            "secondary-fixed": "#ffe088",
-            "tertiary-container": "#312100",
-            "champagne-light": "#F3E5AB",
-            "surface-dim": "#dbdad6",
-            "surface-tint": "#496457",
-            "racing-green-subtle": "#132E25",
-            "on-tertiary-fixed": "#261900",
-            "primary": "#00120a",
-            "error": "#ba1a1a",
-            "secondary": "#735c00",
-            "inverse-surface": "#30312e"
-          },
-          borderRadius: {
-            DEFAULT: "0.25rem",
-            lg: "0.5rem",
-            xl: "0.75rem",
-            full: "9999px"
-          },
-          spacing: {
-            margin: "4rem",
-            "space-md": "1rem",
-            "space-xs": "0.25rem",
-            "space-xl": "3.5rem",
-            gutter: "1.5rem",
-            "space-sm": "0.5rem",
-            "gutter-mobile": "1rem",
-            "space-lg": "2rem",
-            "margin-mobile": "1.5rem"
-          },
-          fontFamily: {
-            "headline-lg-mobile": ["Playfair Display", "serif"],
-            "label-sm": ["Montserrat", "sans-serif"],
-            "display-xl": ["Playfair Display", "serif"],
-            "body-sm": ["Montserrat", "sans-serif"],
-            "label-lg": ["Montserrat", "sans-serif"],
-            "label-md": ["Montserrat", "sans-serif"],
-            "body-lg": ["Montserrat", "sans-serif"],
-            "display-xl-mobile": ["Playfair Display", "serif"],
-            "body-md": ["Montserrat", "sans-serif"],
-            "headline-sm": ["Playfair Display", "serif"],
-            "headline-md": ["Playfair Display", "serif"],
-            "headline-lg": ["Playfair Display", "serif"]
-          },
-          fontSize: {
-            "headline-lg-mobile": ["30px", { lineHeight: "38px", fontWeight: "500" }],
-            "label-sm": ["10px", { lineHeight: "12px", letterSpacing: "0.22em", fontWeight: "500" }],
-            "display-xl": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "600" }],
-            "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
-            "label-lg": ["12px", { lineHeight: "16px", letterSpacing: "0.14em", fontWeight: "600" }],
-            "label-md": ["11px", { lineHeight: "14px", letterSpacing: "0.18em", fontWeight: "600" }],
-            "body-lg": ["17px", { lineHeight: "28px", fontWeight: "400" }],
-            "display-xl-mobile": ["38px", { lineHeight: "46px", letterSpacing: "-0.01em", fontWeight: "600" }],
-            "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }],
-            "headline-sm": ["22px", { lineHeight: "30px", fontWeight: "600" }],
-            "headline-md": ["28px", { lineHeight: "36px", fontWeight: "600" }],
-            "headline-lg": ["40px", { lineHeight: "48px", letterSpacing: "-0.01em", fontWeight: "500" }]
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="assets/css/tailwind-main.min.css?v=20261206_sec1"/>
 
   <!-- Hoja de Estilos Personalizada -->
   <link rel="stylesheet" href="styles.css?v=20261129_v1">
@@ -1587,7 +1475,7 @@
                         Presencia omnipresente en todos los puntos del club, materiales impresos, trofeo, indumentaria, transmisiones y publicidad oficial ('Nations Cup 2027 presentado por [Su Marca]').
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20solicitar%20la%20exclusividad%20del%20Nombre%20del%20Torneo%20(80,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-gradient-to-r from-[#A88344] via-[#D4AF37] to-[#A88344] text-[#07140E] hover:scale-105 text-[11px] font-label-sm uppercase font-bold transition-all shadow-sm" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20solicitar%20la%20exclusividad%20del%20Nombre%20del%20Torneo%20(80,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-gradient-to-r from-[#A88344] via-[#D4AF37] to-[#A88344] text-[#07140E] hover:scale-105 text-[11px] font-label-sm uppercase font-bold transition-all shadow-sm" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1610,7 +1498,7 @@
                         Branding central exclusivo en el jersey oficial de una de las 6 selecciones participantes (España, Alemania, México, Canadá, USA o Argentina) durante todos los encuentros.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Sponsoreo%20Exclusivo%20de%20un%20Equipo%20(25,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Sponsoreo%20Exclusivo%20de%20un%20Equipo%20(25,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1633,7 +1521,7 @@
                         Menciones y agradecimientos de honor por el locutor y narrador oficial en vivo durante cada chukker, apertura de partidos, premiaciones y ceremonias de gala.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20del%20Speaker%20del%20Torneo%20(20,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20del%20Speaker%20del%20Torneo%20(20,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1656,7 +1544,7 @@
                         Emisión continua y rotativa de spots audiovisuales en alta definición en las pantallas LED monumentales ubicadas en el campo principal y zona clubhouse.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20de%20V%C3%ADdeos%20en%20Pantallas%20Gigantes%20(20,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20de%20V%C3%ADdeos%20en%20Pantallas%20Gigantes%20(20,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1679,7 +1567,7 @@
                         Denominación oficial del campo central reglamentario de 300 x 200m en toda la cartelería, planos, programa de mano y menciones en transmisiones.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Nombre%20del%20Campo%20de%20Polo%20(15,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Nombre%20del%20Campo%20de%20Polo%20(15,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1702,7 +1590,7 @@
                         Presencia estática de cartelera en las tablas perimetrales del campo con alta exposición en fotos de acción ecuestre, transmisiones y cobertura de medios.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20de%20Cartelera%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20de%20Cartelera%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1725,7 +1613,7 @@
                         Presentación oficial del trofeo y obsequio conmemorativo al mejor jugador del torneo durante la ceremonia de premiación con mención de honor y cobertura de prensa.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20Premio%20Mejor%20Jugador%20MVP%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20Premio%20Mejor%20Jugador%20MVP%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1748,7 +1636,7 @@
                         Presentación de la manta conmemorativa y reconocimiento al mejor ejemplar equino de la final, destacando la excelencia, crianza y nobleza del caballo de polo.
                       </td>
                       <td class="py-3.5 px-4 text-right">
-                        <a data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20Premio%20Mejor%20Caballo%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
+                        <a rel="noopener noreferrer" data-i18n="btn_reserve_item" href="https://wa.me/529986601930?text=Hola,%20deseo%20bloquear%20el%20Patrocinio%20Premio%20Mejor%20Caballo%20(5,000%20USD)%20para%20Nations%20Cup%202027." class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-racing-green-dark text-champagne-light hover:bg-warm-bronze text-[11px] font-label-sm uppercase font-semibold transition-colors" target="_blank">Reservar</a>
                       </td>
                     </tr>
 
@@ -1788,7 +1676,7 @@
                   </li>
                 </ul>
               </div>
-              <a data-i18n="gastro_btn" class="w-full text-center py-2.5 px-4 rounded-DEFAULT bg-racing-green-dark hover:bg-racing-green-mid text-champagne-light hover:text-white font-label-sm text-[11px] uppercase tracking-wider font-semibold transition-colors block" href="https://wa.me/529986601930?text=Hola,%20deseo%20postular%20nuestro%20restaurante%20como%20Sponsor%20Gastron%C3%B3mico%20para%20Nations%20Cup%202027." target="_blank">
+              <a rel="noopener noreferrer" data-i18n="gastro_btn" class="w-full text-center py-2.5 px-4 rounded-DEFAULT bg-racing-green-dark hover:bg-racing-green-mid text-champagne-light hover:text-white font-label-sm text-[11px] uppercase tracking-wider font-semibold transition-colors block" href="https://wa.me/529986601930?text=Hola,%20deseo%20postular%20nuestro%20restaurante%20como%20Sponsor%20Gastron%C3%B3mico%20para%20Nations%20Cup%202027." target="_blank">
                 Postular Restaurante vía WhatsApp
               </a>
             </div>
@@ -1820,7 +1708,7 @@
                   </li>
                 </ul>
               </div>
-              <a data-i18n="mobility_btn" class="w-full text-center py-2.5 px-4 rounded-DEFAULT bg-racing-green-dark hover:bg-racing-green-mid text-champagne-light hover:text-white font-label-sm text-[11px] uppercase tracking-wider font-semibold transition-colors block" href="https://wa.me/529986601930?text=Hola,%20deseo%20coordinar%20una%20alianza%20de%20Movilidad%20o%20Transporte%20Oficial%20para%20Nations%20Cup%202027." target="_blank">
+              <a rel="noopener noreferrer" data-i18n="mobility_btn" class="w-full text-center py-2.5 px-4 rounded-DEFAULT bg-racing-green-dark hover:bg-racing-green-mid text-champagne-light hover:text-white font-label-sm text-[11px] uppercase tracking-wider font-semibold transition-colors block" href="https://wa.me/529986601930?text=Hola,%20deseo%20coordinar%20una%20alianza%20de%20Movilidad%20o%20Transporte%20Oficial%20para%20Nations%20Cup%202027." target="_blank">
                 Coordinar Alianza vía WhatsApp
               </a>
             </div>
@@ -2800,6 +2688,6 @@
   </div>
 
   <!-- Scripts del Motor Principal de la Aplicacion -->
-  <script src="app.js?v=20261129_v2"></script>
+  <script src="app.js?v=20261206_sec1"></script>
 </body>
 </html>
