@@ -10,11 +10,18 @@ const crypto = require("crypto");
 const ROOT = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(__dirname, "integrity-manifest.json");
 
-function sha256(filePath) {
-  const buf = fs.readFileSync(filePath);
+function isTextFile(relPath) {
+  return path.basename(relPath) === ".htaccess" || /\.(html|js|css|txt|xml|json|htaccess)$/i.test(relPath);
+}
+
+function sha256(filePath, relPath) {
+  const raw = fs.readFileSync(filePath);
+  const data = isTextFile(relPath)
+    ? Buffer.from(raw.toString("utf8").replace(/\r\n/g, "\n"), "utf8")
+    : raw;
   return {
-    size: buf.length,
-    sha256: crypto.createHash("sha256").update(buf).digest("hex")
+    size: data.length,
+    sha256: crypto.createHash("sha256").update(data).digest("hex")
   };
 }
 
@@ -59,7 +66,7 @@ const files = {};
 for (const relPath of allTargets) {
   const absPath = path.join(ROOT, relPath);
   if (fs.existsSync(absPath)) {
-    files[relPath] = sha256(absPath);
+    files[relPath] = sha256(absPath, relPath);
   }
 }
 

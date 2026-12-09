@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:24:02.778Z",
+  "generatedAt": "2026-12-09T16:52:07.796Z",
   "site": "https://www.nationscup2027.com",
   "invariants": {
     "expectedPhone": "529986601930",
@@ -9,8 +9,8 @@
   },
   "files": {
     ".htaccess": {
-      "size": 5924,
-      "sha256": "c4da45b45df0ec1c7fc09e4f04534d71975007cdf2ebadfd1d3a7541fc6079c7"
+      "size": 6840,
+      "sha256": "211a6012a7ff15b2a25db0b02ae1e8d69232480168d6d32a18d3d57dca4c7a18"
     },
     ".well-known/security.txt": {
       "size": 176,
@@ -21,52 +21,52 @@
       "sha256": "1809668f2c4d1f21966aade0ad6929d4f14cb4276650e2312a276c9d02a1569c"
     },
     "sitemap.xml": {
-      "size": 4639,
-      "sha256": "0aecd06eea599ccb8b03e87712a8dd7ecaf0a531afd8eaf67bf5cd8d2eec1286"
+      "size": 4548,
+      "sha256": "260899774e1499b5cb8f0540d533c7def8574da4ca20b1364c1bc5b58e378f68"
     },
     "styles.css": {
-      "size": 10691,
-      "sha256": "dc70c354577df388708260cf7d1c2160df12e0c745af935bdee721b12b5f993a"
+      "size": 10759,
+      "sha256": "a878f9ef0c126cc32c32b1c8384249a922966df1b1b165e641adadef43c44a34"
     },
     "app.js": {
-      "size": 209803,
-      "sha256": "47a0e82ce83c36e97bc90f8df3177a263e0abc8c65f8ca1aa4faeef6abfae052"
+      "size": 163133,
+      "sha256": "b0ac6739d885d335ad4813c7712637f2aac2bd1522c356303597fdf0d8eeaecf"
     },
     "programa.jpeg": {
       "size": 576816,
       "sha256": "dc1c191a92e161097cab71f94fe15ba0ccf70cb5044500226d68d6246cb004a5"
     },
     "contacto.html": {
-      "size": 86372,
-      "sha256": "b86dbed49aa916325897994614a90744148e36ab48f1fa63affd68db8116d140"
+      "size": 85273,
+      "sha256": "758ca6da80cb5927bc31afbb6a9ece00e224ea1a3e77ecc69f129f3c8dfb2517"
     },
     "galeria.html": {
-      "size": 89298,
-      "sha256": "ba28d1fd059abd03ea352b713129ddd9259d2fc81271f8c00fae57b10f3ac0c6"
+      "size": 88176,
+      "sha256": "0eb86d383d83bb1a2d6b4334dfc2dd26514a03b5fb69fd0530f1813af159f9c2"
     },
     "index.html": {
-      "size": 215009,
-      "sha256": "69882a05c6c0e2b69d4e9a51bb13299b526acf6b51e20a34bf4737df56d8b520"
+      "size": 212318,
+      "sha256": "86599b27819ea85fa63ca53fa197640e5c406661884fef70ae7ea62a22cb9a35"
     },
     "layout.html": {
-      "size": 133422,
-      "sha256": "2af7fa979749e1da90bb003ca7b9c8afc478bfc88c65169e4e507a7bc702dfbb"
+      "size": 132009,
+      "sha256": "7bce4a886a2f83fc4f15b9e2862fccadc8e26ca0d1dadeb0c6896a45da056f29"
     },
     "patrocinios.html": {
-      "size": 124163,
-      "sha256": "9aae3e1448dd0b56b824423250238820784d820bd19dedafbd97906ab7888949"
+      "size": 122627,
+      "sha256": "d46e8ce557c428881991000470fdd0a8def9d6891f688fe74f8b113b3a13d3d0"
     },
     "pitch-deck.html": {
-      "size": 87297,
-      "sha256": "2799b0ef442068dcdbf7f1f7faf371a19c3e44429feb7cf0949cac14aababfec"
+      "size": 86149,
+      "sha256": "4566fb91d03f6578385b81a52a8e5f0eac693694303b9e38ba74d21b8edd8a07"
     },
     "programa.html": {
-      "size": 60262,
-      "sha256": "a11ae2bbc6b8ffda80b131864ac19ecc94bf77f9873ae43537793f23e2ed3c53"
+      "size": 59334,
+      "sha256": "bd7e62c2239cce59f3ec9c8c614d088aa29953bcb910551aa8151e7f6fcc7d93"
     },
     "tour-360.html": {
-      "size": 81667,
-      "sha256": "a8088bc8a012b839ac314d7f417b8bf15d542075a841adc1592fbee4cc052ab7"
+      "size": 80613,
+      "sha256": "a9926e07b8291a327ef03f476168021bb74cd0fceb85c46238439ec702dda15d"
     },
     "assets/css/tailwind-layout.min.css": {
       "size": 35659,

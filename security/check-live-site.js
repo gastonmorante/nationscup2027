@@ -19,14 +19,15 @@ const BASE_URL = (process.env.TARGET_URL || "https://www.nationscup2027.com").re
 const WARN_ONLY = process.argv.includes("--warn-only");
 const MANIFEST_PATH = path.join(__dirname, "integrity-manifest.json");
 
-function fetchUrl(urlStr, redirectsLeft = 3) {
+function fetchUrl(urlStr, redirectsLeft = 3, options = {}) {
   return new Promise((resolve, reject) => {
     const mod = urlStr.startsWith("https:") ? https : http;
-    const req = mod.get(
+    const req = mod.request(
       urlStr,
       {
+        method: options.method || "GET",
         headers: {
-          "User-Agent": "NationsCup2027-SecurityMonitor/1.0",
+          "User-Agent": options.userAgent || "NationsCup2027-SecurityMonitor/1.0",
           "Cache-Control": "no-cache"
         },
         timeout: 15000
@@ -35,7 +36,7 @@ function fetchUrl(urlStr, redirectsLeft = 3) {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirectsLeft > 0) {
           const nextUrl = new URL(res.headers.location, urlStr).toString();
           res.resume();
-          return resolve(fetchUrl(nextUrl, redirectsLeft - 1));
+          return resolve(fetchUrl(nextUrl, redirectsLeft - 1, options));
         }
         const chunks = [];
         res.on("data", c => chunks.push(c));
@@ -55,11 +56,19 @@ function fetchUrl(urlStr, redirectsLeft = 3) {
       req.destroy(new Error(`Request timeout for ${urlStr}`));
     });
     req.on("error", reject);
+    req.end();
   });
 }
 
-function sha256Hex(buf) {
-  return crypto.createHash("sha256").update(buf).digest("hex");
+function isTextFile(relPath) {
+  return path.basename(relPath) === ".htaccess" || /\.(html|js|css|txt|xml|json|htaccess)$/i.test(relPath);
+}
+
+function sha256Hex(buf, relPath = "") {
+  const data = relPath && isTextFile(relPath)
+    ? Buffer.from(buf.toString("utf8").replace(/\r\n/g, "\n"), "utf8")
+    : buf;
+  return crypto.createHash("sha256").update(data).digest("hex");
 }
 
 async function main() {
@@ -207,7 +216,7 @@ async function main() {
         fail(`Hash [${relPath}]: HTTP ${res.status} (missing on server)`);
         continue;
       }
-      const actualHash = sha256Hex(res.body);
+      const actualHash = sha256Hex(res.body, relPath);
       if (actualHash === expected.sha256) {
         pass(`Hash [${relPath}]: Exact SHA-256 match.`);
       } else {
@@ -257,6 +266,34 @@ async function main() {
     }
   } catch (e) {
     fail(`security.txt: Request failed (${e.message})`);
+  }
+
+  // 6. HTTP Methods Lockdown Test
+  for (const method of ["POST", "DELETE"]) {
+    try {
+      const res = await fetchUrl(`${BASE_URL}/`, 0, { method });
+      if (res.status === 403 || res.status === 405) {
+        pass(`HTTP Method [${method} /]: Blocked with HTTP ${res.status}.`);
+      } else {
+        fail(`HTTP Method [${method} /]: Expected 403/405 but returned HTTP ${res.status}`);
+      }
+    } catch (e) {
+      fail(`HTTP Method [${method} /]: Request failed (${e.message})`);
+    }
+  }
+
+  // 7. Anti-Scraper / Anti-Cloning Lockdown Test
+  for (const ua of ["HTTrack/3.0", "Wget/1.21"]) {
+    try {
+      const res = await fetchUrl(`${BASE_URL}/`, 0, { userAgent: ua });
+      if (res.status === 403) {
+        pass(`Anti-Scraper [UA=${ua}]: Blocked with HTTP 403.`);
+      } else {
+        fail(`Anti-Scraper [UA=${ua}]: Expected HTTP 403, got HTTP ${res.status} (pending Hostinger deploy of updated .htaccess)`);
+      }
+    } catch (e) {
+      fail(`Anti-Scraper [UA=${ua}]: Request failed (${e.message})`);
+    }
   }
 
   // Summary output

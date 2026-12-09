@@ -179,6 +179,26 @@
       flex: 1;
       background: linear-gradient(to right, transparent, rgba(212,175,55,0.4), transparent);
     }
+
+    /* Anti-copy & media drag protection (preserves form inputs and explicit copyable elements) */
+    body {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, [contenteditable="true"], .allow-copy {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+      -webkit-touch-callout: default;
+    }
+    img, video {
+      -webkit-user-drag: none;
+      user-drag: none;
+    }
   </style>
 </head>
 <body class="selection:bg-[#D4AF37] selection:text-[#06110B] antialiased">
@@ -1053,7 +1073,7 @@
   <!-- ============================================================================== -->
   <!-- 9. SCRIPTS: APLICACIÓN Y CONTROLADOR INTERACTIVO DEL LAYOUT                     -->
   <!-- ============================================================================== -->
-  <script src="app.js?v=20261206_sec1"></script>
+  <script src="app.js?v=20261209_sec2"></script>
   <script>
     // ZONES DATA EMBEDDED WITH SCREEN ON THE LEFT WING (25.1% Left, 13.4% Top)
     window.NC_ZONES = [

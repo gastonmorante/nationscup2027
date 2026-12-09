@@ -40,10 +40,21 @@ AddDefaultCharset UTF-8
   RewriteRule ^(?!\.well-known/)(.*/)?\. - [F,L]
 
   # Block executable, backup, config, and internal extensions everywhere
-  RewriteRule \.(php[0-9]?|phtml|phar|cgi|pl|py|sh|asp|aspx|jsp|sql|bak|old|orig|tmp|log|ini|bat|url|md|zip|prproj|prin)$ - [F,NC,L]
+  RewriteRule \.(php[0-9]?|phtml|phar|cgi|pl|py|sh|asp|aspx|jsp|sql|bak|old|orig|tmp|log|ini|bat|url|md|zip|map|prproj|prin)$ - [F,NC,L]
 
   # Block access to repo-only directories if ever uploaded by mistake
-  RewriteRule ^(security|\.github)(/|$) - [F,NC,L]
+  RewriteRule ^(security|\.github|src)(/|$) - [F,NC,L]
+
+  # Block automated site cloners, offline downloaders, and code scrapers
+  # (Preserves Googlebot, Bingbot, social previews, normal browsers, and NationsCup2027-SecurityMonitor)
+  RewriteCond %{HTTP_USER_AGENT} (HTTrack|WebCopier|SiteSucker|Teleport|Offline\sExplorer|WebZIP|WebStripper|WebReaper|Cyotek|wget|curl|libwww-perl|python-requests|python-urllib|Scrapy|Go-http-client|Java/|AhrefsBot|SemrushBot|MJ12bot|DotBot|BLEXBot|Bytespider|GPTBot|CCBot|DataForSeoBot|PetalBot) [NC]
+  RewriteRule .* - [F,L]
+
+  # Anti-Hotlinking: block external websites from embedding renders, photos, videos, and PDFs
+  RewriteCond %{HTTP_REFERER} !^$
+  RewriteCond %{HTTP_REFERER} !^https?://(www\.)?nationscup2027\.com(/|$) [NC]
+  RewriteCond %{HTTP_REFERER} !^https?://(www\.)?(google|bing|yahoo|duckduckgo|facebook|instagram|linkedin|t\.co|whatsapp)\. [NC]
+  RewriteRule \.(jpe?g|png|webp|jfif|mp4|webm|pdf)$ - [F,NC,L]
 
   # Force HTTPS
   RewriteCond %{HTTPS} off [OR]
